@@ -1,0 +1,98 @@
+/* ============================================================
+   SAFE NAV 360X — GLOBAL DESIGN TOKENS
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+:root {
+  /* ── COLOR SYSTEM ── */
+  --bg-primary:       #0D1B2E;
+  --bg-secondary:     #0F2035;
+  --bg-tertiary:      #112240;
+  --bg-elevated:      #142847;
+
+  --card-primary:     #EFF1F5;
+  --card-secondary:   #E8EBF0;
+  --card-tertiary:    #DDE0E8;
+  --card-muted:       #F5F6F9;
+
+  --accent-blue:      #4A9EE0;
+  --accent-blue-lt:   #6BB5EA;
+  --accent-blue-dk:   #2E7EC4;
+  --accent-blue-10:   rgba(74,158,224,0.10);
+  --accent-blue-20:   rgba(74,158,224,0.20);
+
+  --text-primary:     #0D1B2E;
+  --text-secondary:   #4A5568;
+  --text-muted:       #8896A6;
+  --text-inverse:     #EFF1F5;
+  --text-inverse-sec: rgba(239,241,245,0.65);
+  --text-accent:      #4A9EE0;
+
+  --success:          #3ABFA8;
+  --warning:          #F5A623;
+  --danger:           #E05C5C;
+  --info:             #4A9EE0;
+
+  --border-light:     rgba(255,255,255,0.07);
+  --border-card:      rgba(0,0,0,0.06);
+
+  /* ── SHADOWS ── */
+  --shadow-card:      0 2px 16px rgba(0,0,0,0.18);
+  --shadow-card-sm:   0 1px 8px rgba(0,0,0,0.12);
+  --shadow-float:     0 8px 32px rgba(0,0,0,0.28);
+  --shadow-nav:       0 -4px 24px rgba(0,0,0,0.32);
+  --shadow-btn:       0 4px 14px rgba(74,158,224,0.30);
+
+  /* ── SPACING ── */
+  --space-xs:   4px;
+  --space-sm:   8px;
+  --space-md:   12px;
+  --space-lg:   16px;
+  --space-xl:   20px;
+  --space-2xl:  24px;
+  --space-3xl:  32px;
+  --space-4xl:  40px;
+  --space-5xl:  48px;
+
+  /* ── BORDER RADIUS ── */
+  --radius-sm:   8px;
+  --radius-md:   12px;
+  --radius-lg:   16px;
+  --radius-xl:   20px;
+  --radius-2xl:  24px;
+  --radius-pill: 999px;
+
+  /* ── TYPOGRAPHY ── */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --text-xs:    11px;
+  --text-sm:    13px;
+  --text-base:  15px;
+  --text-md:    17px;
+  --text-lg:    20px;
+  --text-xl:    24px;
+  --text-2xl:   28px;
+  --text-3xl:   34px;
+
+  --weight-light:     300;
+  --weight-regular:   400;
+  --weight-medium:    500;
+  --weight-semibold:  600;
+  --weight-bold:      700;
+  --weight-extrabold: 800;
+  --weight-black:     900;
+
+  /* ── TRANSITIONS ── */
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast:    150ms;
+  --dur-normal:  250ms;
+  --dur-slow:    400ms;
+
+  /* ── MOBILE SHELL ── */
+  --app-width:   390px;
+  --app-height:  844px;
+  --nav-height:  76px;
+  --header-height: 60px;
+  --statusbar-height: 44px;
+}
